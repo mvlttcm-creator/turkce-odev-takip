@@ -1,5 +1,6 @@
 {
-  "version": "1.6.1",
-  "apk_url": "https://github.com/mvlttcm-creator/turkce-odev-takip/releases/latest/download/Turkce_Odev_Takip.apk",
-  "notes": "✨ Yenilikler & Düzeltmeler (v1.6.1):\n• Aylık Rapor ve Velilerle Paylaş butonları yenilendi ve tıklanma sorunu giderildi\n• Aylık raporda hem 'Metin Olarak (WhatsApp)' hem de 'Görsel Raporu Paylaş' seçenekleri eklendi\n• Özel karakterli sınıf adlarında (örn. 7/A) paylaşım görselinin oluşturulması düzeltildi\n• Çizelge ekranındaki buton yerleşimi genişletildi ve kullanım kolaylaştırıldı"
+  "version": "1.7.0",
+  "build_number": 8,
+  "apk_url": "https://github.com/mvlttcm-creator/turkce-odev-takip/releases/download/v1.7.0/Turkce_Odev_Takip.apk",
+  "notes": "Ay sonu otomatik görsel ödev kontrol raporu ve velilerle tek tıkla doğrudan paylaşma özelliği eklendi."
 }
